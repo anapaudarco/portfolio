@@ -74,13 +74,7 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-
 .nome{font-size:clamp(44px,6vw,78px);font-weight:700;letter-spacing:-.045em;line-height:1;margin:20px 0 16px}
 .nichos-linha{font-size:18px;color:var(--apoio);font-weight:500}
 .frase{font-size:16px;margin:14px 0 32px;max-width:520px}
-.provas{display:flex;margin-bottom:36px}
-.prova{padding:0 28px;border-left:1px solid var(--linha)}
-.prova:first-child{padding-left:0;border-left:0}
-.prova b{display:block;font-size:28px;font-weight:600;color:var(--titulo);letter-spacing:-.03em;line-height:1.25}
-.prova b.lacuna-txt{display:inline-block;margin-bottom:6px;font-size:13px;font-weight:500;letter-spacing:0}
 .vcard h3.lacuna-txt{font-size:13px;font-weight:500;letter-spacing:0}
-.prova span{display:block;font-size:13px;color:var(--apoio)}
 .foto-capa{position:relative}
 .foto-capa .foto{box-shadow:18px 18px 0 var(--acento-claro)}
 .sobre .foto{box-shadow:-18px 18px 0 var(--acento-claro)}
@@ -134,31 +128,11 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-
 .trilho.arrastando{scroll-snap-type:none;cursor:grabbing}
 .trilho.arrastando .vframe{cursor:grabbing}
 
-/* Serviços e valores */
-.passos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:44px}
-.passo{border-top:1px solid var(--linha);padding-top:18px}
-.passo .tag{font-size:12px;padding:4px 12px}
-.passo h3{font-size:16px;font-weight:600;letter-spacing:-.02em;margin:12px 0 6px}
-.passo p{font-size:14px;color:var(--apoio)}
-.pacotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:56px;max-width:780px}
-.pacote-topo{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.pacote-topo .tag{font-size:12px;padding:4px 12px}
-.pacote{background:var(--papel);border:1px solid var(--linha);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:16px}
-.pacote h3{font-size:18px;font-weight:600;letter-spacing:-.02em}
-.valor{font-size:32px;font-weight:600;color:var(--titulo);letter-spacing:-.035em;line-height:1.2}
-.valor small{display:block;font-size:13px;font-weight:400;color:var(--apoio);letter-spacing:0}
-.pacote ul{list-style:none;display:grid;gap:10px;flex:1}
-.pacote li{display:flex;gap:10px;align-items:flex-start;font-size:14px}
-.pacote .check{width:20px;height:20px;margin-top:1px}
-.pacote .check svg{width:10px;height:10px}
-.pacote .btn{width:100%}
-.obs{font-size:14px;color:var(--apoio);margin-top:24px;max-width:720px}
-
 /* Contato */
 .contato{text-align:center}
 .contato .sub{margin:0 auto}
 .contato .acoes{justify-content:center;margin-top:30px}
-.duvidas{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:72px;text-align:left}
+.duvidas{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:72px;text-align:left}
 .duvida{border-top:1px solid var(--linha);padding-top:18px}
 .duvida h3{font-size:15px;font-weight:600;letter-spacing:-.01em;margin-bottom:6px}
 .duvida p{font-size:14px;color:var(--apoio)}
@@ -190,8 +164,7 @@ footer b{color:var(--papel);font-weight:600}
   .abrir-menu{display:inline-flex}
   .capa .wrap,.sobre .wrap{grid-template-columns:1fr;gap:48px}
   .foto-capa,.sobre .foto{max-width:460px}
-  .duvidas,.passos{grid-template-columns:1fr 1fr}
-  .pacotes{grid-template-columns:1fr;max-width:520px}
+  .duvidas{grid-template-columns:1fr 1fr}
 }
 /* Celular */
 @media (max-width:520px){
@@ -199,14 +172,11 @@ footer b{color:var(--papel);font-weight:600}
   section{padding:64px 0}
   .capa{padding:calc(var(--menu) + 32px) 0 72px}
   .nichos-linha{font-size:16px}
-  .prova{padding:0 14px}
-  .prova b{font-size:22px}
   .acoes .btn{flex:1 1 100%}
   .selo{left:12px;bottom:12px}
   .trilho{grid-auto-columns:78%;gap:14px}
   .nicho-topo h3{font-size:24px}
-  .duvidas,.passos{grid-template-columns:1fr;gap:20px}
-  .pacote{padding:22px}
+  .duvidas{grid-template-columns:1fr;gap:20px}
   .metodo{border-radius:20px}
 }
 @media (prefers-reduced-motion:reduce){
@@ -224,7 +194,6 @@ footer b{color:var(--papel);font-weight:600}
     <nav class="links" id="links" aria-label="Seções">
       <a href="#sobre">Sobre mim</a>
       <a href="#nichos">Nichos</a>
-      <a href="#servicos">Serviços e valores</a>
       <a href="#contato" class="btn">Falar comigo</a>
     </nav>
   </div>
@@ -239,7 +208,6 @@ footer b{color:var(--papel);font-weight:600}
         <h1 class="nome" id="capaNome"></h1>
         <p class="nichos-linha" id="capaNichos"></p>
         <p class="frase" id="capaFrase"></p>
-        <div class="provas" id="capaProvas"></div>
         <div class="acoes">
           <a class="btn" href="#nichos">Ver meus vídeos</a>
           <a class="btn sec" href="#contato">Falar comigo</a>
@@ -284,20 +252,8 @@ footer b{color:var(--papel);font-weight:600}
     </div>
   </section>
 
-  <!-- 4. SERVIÇOS E VALORES -->
-  <section class="alt" id="servicos">
-    <div class="wrap">
-      <span class="tag">Serviços e valores</span>
-      <h2>Como funciona trabalhar <em>comigo</em></h2>
-      <p class="sub">Do primeiro contato ao vídeo pronto, cada etapa é combinada com você.</p>
-      <ol class="passos" id="passos"></ol>
-      <div class="pacotes" id="pacotes"></div>
-      <p class="obs" id="servicosObs"></p>
-    </div>
-  </section>
-
-  <!-- 5. CONTATO -->
-  <section class="contato" id="contato">
+  <!-- 4. CONTATO -->
+  <section class="contato alt" id="contato">
     <div class="wrap">
       <span class="tag">Contato</span>
       <h2>Bora fazer o vídeo da sua <em>marca</em>?</h2>
@@ -542,11 +498,6 @@ function montarCapa() {
   $('#capaNome').append(partes.join(' ') + (ultimo ? ' ' : ''), ultimo ? el('em', { text: ultimo }) : '');
   $('#capaNichos').textContent = 'UGC creator de ' + DADOS.nichosResumo;
   $('#capaFrase').textContent = DADOS.frase;
-  DADOS.provas.forEach((p) => {
-    $('#capaProvas').append(el('div', { class: 'prova' },
-      p.valor ? el('b', { text: p.valor }) : lacunaTexto('preencha', 'b'),
-      el('span', { text: p.rotulo })));
-  });
   colocarFoto($('#capaFoto'), DADOS.fotoCapa,
     'Retrato com rosto, luz natural e ambiente real. Sem selfie: a capa mostra o seu nível.', 'Foto de ' + DADOS.nome, false);
 
@@ -616,33 +567,6 @@ function montarNichos() {
   }
 }
 
-function montarServicos() {
-  const s = DADOS.servicos;
-  s.passos.forEach((p, i) => $('#passos').append(el('li', { class: 'passo' },
-    el('span', { class: 'tag', text: 'Passo ' + (i + 1) }),
-    p.titulo ? el('h3', { text: p.titulo }) : el('h3', {}, lacunaTexto('Nome da etapa')),
-    p.texto ? el('p', { text: p.texto }) : el('p', {}, lacunaTexto('Explique a etapa em uma linha')))));
-
-  s.pacotes.forEach((p) => {
-    const itens = (p.inclui || []).filter(Boolean);
-    $('#pacotes').append(el('article', { class: 'pacote' },
-      el('div', { class: 'pacote-topo' },
-        p.nome ? el('h3', { text: p.nome }) : el('h3', {}, lacunaTexto('Nome do pacote (ex.: 1 vídeo)')),
-        p.selo ? el('span', { class: 'tag', text: p.selo }) : null),
-      el('div', { class: 'valor' },
-        p.valor ? p.valor : lacunaTexto('R$ valor'),
-        el('small', { text: p.detalheValor || 'por pacote' })),
-      el('ul', {}, itens.length
-        ? itens.map((t) => el('li', {}, el('span', { class: 'check', html: ICONES.check }), el('span', { text: t })))
-        : el('li', {}, lacunaTexto('O que está incluído (vídeos, roteiro, revisões...)'))),
-      el('a', { class: 'btn sec', href: '#contato', text: 'Quero esse' })));
-  });
-
-  const obs = $('#servicosObs');
-  if (s.observacao) obs.textContent = s.observacao;
-  else obs.append(lacunaTexto('Observação opcional (ex.: como cobra uso em anúncio ou exclusividade)'));
-}
-
 function montarContato() {
   const c = contatoPrincipal();
   botaoContato($('#botaoContato'), c);
@@ -664,7 +588,6 @@ function montar() {
   montarCapa();
   montarSobre();
   montarNichos();
-  montarServicos();
   montarContato();
 
   $('#fecharPlayer').addEventListener('click', fecharPlayer);
@@ -695,11 +618,6 @@ const DADOS = {
   nichosResumo: "beleza, skincare e maquiagem",
   // A frase do que você faz pela marca
   frase: "Crio conteúdos autênticos e estratégicos que conectam marcas e pessoas, apresentando produtos de forma natural, como uma indicação de amiga, despertando confiança e vontade de comprar.",
-  // Os números da capa: valor em destaque e o texto embaixo.
-  provas: [
-    { valor: "2", rotulo: "nichos que domino" },
-    { valor: "7 a 10 dias", rotulo: "prazo de entrega" }
-  ],
   // Fotos (coloque os arquivos na pasta midia com estes nomes)
   fotoCapa: "midia/capa.jpg",
   fotoSobre: "midia/sobre.jpg",
@@ -733,39 +651,10 @@ const DADOS = {
       { titulo: "Garnier Vitamina C", formato: "Review", video: "midia/nichos/skincare/4.mp4" }
     ] }
   ],
-  // Serviços e valores
-  servicos: {
-    // Como funciona: uma etapa por linha (titulo e texto curto)
-    passos: [
-      { titulo: "Briefing", texto: "Você me conta do produto, do público e do objetivo do vídeo." },
-      { titulo: "Roteiro", texto: "Escrevo o roteiro pensando na dor da sua cliente e você aprova antes de eu gravar." },
-      { titulo: "Gravação e edição", texto: "Gravo e edito pronto pra anúncio, com gancho forte e som tratado." },
-      { titulo: "Entrega", texto: "Você recebe o vídeo no prazo combinado, pronto pra postar ou anunciar." }
-    ],
-    // Pacotes: nome, valor (ex.: "R$ 300"), detalheValor (texto pequeno embaixo do valor),
-    // selo (opcional, etiqueta lavanda no canto) e o que inclui
-    pacotes: [
-      { nome: "1 vídeo", valor: "R$ 200", detalheValor: "por vídeo", selo: "", inclui: [
-        "Roteiro meu, aprovado por você antes de gravar",
-        "Edição pronta pra anúncio, com gancho forte e som tratado",
-        "Até 2 revisões",
-        "Entrega em 7 a 10 dias"
-      ] },
-      { nome: "3 vídeos", valor: "R$ 500", detalheValor: "você economiza R$ 100", selo: "Mais vantajoso", inclui: [
-        "3 roteiros meus, aprovados por você antes de gravar",
-        "Edição pronta pra anúncio, com gancho forte e som tratado",
-        "Até 2 revisões",
-        "Entrega em 7 a 10 dias"
-      ] }
-    ],
-    // Uma linha opcional embaixo dos pacotes
-    observacao: "Quer usar o vídeo em anúncio pago? É só somar R$ 150 por 30 dias de anúncio."
-  },
   // As dúvidas do contato (pergunta e resposta).
   duvidas: [
-    { pergunta: "Onde posso usar o conteúdo?", resposta: "Nas redes sociais da sua marca. Pra usar em anúncio pago, é só somar R$ 150 por 30 dias." },
-    { pergunta: "Por quanto tempo?", resposta: "Nas redes da sua marca, o vídeo pode ficar postado sem prazo. Em anúncio pago, o uso vale por 30 dias e pode ser renovado." },
-    { pergunta: "Qual o prazo?", resposta: "A entrega leva de 7 a 10 dias." }
+    { pergunta: "Onde posso usar o conteúdo?", resposta: "Nas redes sociais da sua marca. O uso em anúncio pago a gente combina em cada projeto." },
+    { pergunta: "Por quanto tempo?", resposta: "Nas redes da sua marca, o vídeo pode ficar postado sem prazo. Em anúncio pago, o tempo é combinado em cada projeto." }
   ]
 };
 </script>
