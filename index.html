@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ana Clara Paudarco | portfólio UGC</title>
+<meta name="description" content="Ana Clara Paudarco, UGC creator de beleza, skincare e maquiagem. Veja meus vídeos e fale comigo.">
+
+<!-- Prévia do link no WhatsApp. Endereço do site publicado. -->
+<meta property="og:title" content="Ana Clara Paudarco">
+<meta property="og:description" content="Crio conteúdos autênticos e estratégicos que conectam marcas e pessoas, apresentando produtos de forma natural, como uma indicação de amiga, despertando confiança e vontade de comprar.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anapaudarco.github.io/portfolio/">
+<meta property="og:image" content="https://anapaudarco.github.io/portfolio/midia/capa.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --branco:#fff; --cinza:#F6F6F4; --linha:#E2E2DD; --titulo:#141414; --texto:#2B2B2B; --apoio:#6B6B66;
+  --roxo:#6B3BF8; --lavanda:#F0EBFF; --menu:68px; --lado:32px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.6;color:var(--texto);background:var(--branco);overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:2px solid var(--roxo);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 var(--lado)}
+section{padding:96px 0;scroll-margin-top:var(--menu)}
+.alt{background:var(--cinza)}
+h1,h2,h3{color:var(--titulo);font-weight:600;letter-spacing:-.035em;line-height:1.12}
+h2{font-size:clamp(28px,3.6vw,44px);margin:16px 0 12px}
+.sub{color:var(--apoio);font-size:16px;max-width:560px}
+
+/* Etiqueta em pílula lavanda */
+.tag{display:inline-flex;align-items:center;gap:6px;background:var(--lavanda);color:var(--roxo);font-size:13px;font-weight:500;line-height:1.3;padding:6px 14px;border-radius:999px;letter-spacing:0}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-size:15px;font-weight:500;border:1px solid var(--titulo);background:var(--titulo);color:#fff;transition:background .2s,border-color .2s}
+.btn:hover{background:#000}
+.btn.sec{background:#fff;color:var(--titulo);border-color:var(--linha)}
+.btn.sec:hover{border-color:var(--titulo)}
+.btn svg{width:18px;height:18px}
+.acoes{display:flex;gap:12px;flex-wrap:wrap}
+
+/* Lacunas listradas (o que ainda falta colocar) */
+.lacuna{width:100%;height:100%;min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:20px;border:1px dashed #CFCFC8;border-radius:inherit;color:var(--apoio);font-size:13px;line-height:1.45;
+  background:repeating-linear-gradient(135deg,#F6F6F4 0 12px,#ECECE7 12px 24px)}
+.lacuna svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.lacuna b{color:var(--titulo);font-weight:600;font-size:13px;word-break:break-word}
+.lacuna span{max-width:260px}
+.lacuna-txt{display:inline-block;padding:4px 10px;border:1px dashed #CFCFC8;border-radius:8px;font-size:13px;font-weight:500;line-height:1.45;letter-spacing:0;color:var(--apoio);
+  background:repeating-linear-gradient(135deg,#F6F6F4 0 8px,#ECECE7 8px 16px)}
+
+/* Menu */
+.menu{position:fixed;inset:0 0 auto;height:var(--menu);background:#fff;border-bottom:1px solid var(--linha);z-index:50}
+.menu .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-weight:600;font-size:17px;color:var(--titulo);letter-spacing:-.03em;white-space:nowrap}
+.logo i{font-style:normal;color:var(--roxo)}
+.links{display:flex;align-items:center;gap:28px;font-size:14px;color:var(--apoio)}
+.links a:not(.btn):hover{color:var(--titulo)}
+.links .btn{min-height:40px;padding:0 18px;font-size:14px;color:#fff}
+.abrir-menu{display:none;align-items:center;gap:8px;height:40px;padding:0 16px;border:1px solid var(--linha);border-radius:999px;font-size:14px;color:var(--titulo)}
+
+/* Capa */
+.capa{padding:calc(var(--menu) + 64px) 0 104px}
+.capa .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
+.nome{font-size:clamp(44px,6vw,78px);font-weight:700;letter-spacing:-.045em;line-height:1;margin:20px 0 16px}
+.nichos-linha{font-size:18px;color:var(--apoio);font-weight:500}
+.frase{font-size:16px;margin:14px 0 32px;max-width:520px}
+.provas{display:flex;margin-bottom:36px}
+.prova{padding:0 28px;border-left:1px solid var(--linha)}
+.prova:first-child{padding-left:0;border-left:0}
+.prova b{display:block;font-size:28px;font-weight:600;color:var(--titulo);letter-spacing:-.03em;line-height:1.25}
+.prova b.lacuna-txt{display:inline-block;margin-bottom:6px;font-size:13px;font-weight:500;letter-spacing:0}
+.vcard h3.lacuna-txt{font-size:13px;font-weight:500;letter-spacing:0}
+.prova span{display:block;font-size:13px;color:var(--apoio)}
+.foto-capa{position:relative}
+.foto{aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--cinza)}
+.foto img{width:100%;height:100%;object-fit:cover}
+#capaFoto img{object-position:50% 20%}
+#sobreFoto img{object-position:50% 60%}
+.selo{position:absolute;left:-32px;bottom:-32px;width:128px;height:128px;border-radius:50%;background:#fff;border:1px solid var(--linha);display:grid;place-items:center}
+.selo svg{position:absolute;inset:0;width:100%;height:100%;animation:gira 26s linear infinite}
+.selo .estrela{width:44px;height:44px;border-radius:50%;background:var(--lavanda);color:var(--roxo);display:grid;place-items:center;font-size:20px;line-height:1}
+@keyframes gira{to{transform:rotate(360deg)}}
+
+/* Sobre mim */
+.sobre .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:center}
+.sobre-texto p{margin-bottom:14px;max-width:560px}
+.difs{list-style:none;margin:26px 0 30px;display:grid;gap:14px}
+.difs li{display:flex;gap:12px;align-items:flex-start;color:var(--titulo)}
+.check{flex:none;width:24px;height:24px;border-radius:50%;background:var(--titulo);display:grid;place-items:center;margin-top:2px}
+.check svg{width:12px;height:12px;stroke:#fff;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.metodo{display:inline-flex;flex-wrap:wrap;gap:4px 8px;align-items:center;background:#fff;border:1px solid var(--linha);border-radius:999px;padding:10px 20px;font-size:14px;color:var(--titulo)}
+.metodo b{color:var(--roxo);font-weight:600}
+
+/* Cards de vídeo */
+.vcard{min-width:0}
+.vframe{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:var(--cinza);cursor:pointer}
+.vframe.sem{cursor:default}
+.vframe video{width:100%;height:100%;object-fit:cover}
+.vcard h3{font-size:16px;font-weight:600;letter-spacing:-.02em;margin-top:14px}
+.vmeta{font-size:13px;color:var(--apoio);margin-top:2px}
+.vcard .lacuna-txt{margin-top:4px}
+.tag-video{position:absolute;top:12px;left:12px;font-size:12px;padding:5px 12px;pointer-events:none}
+.play{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--titulo);display:grid;place-items:center;pointer-events:none}
+.play svg{width:16px;height:16px;fill:currentColor;margin-left:2px}
+/* Nichos */
+.atalhos{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.atalho{border:1px solid var(--linha);border-radius:999px;padding:8px 18px;font-size:14px;background:#fff;color:var(--titulo);text-transform:capitalize}
+.atalho:hover{border-color:var(--titulo)}
+.nicho{margin-top:64px;scroll-margin-top:calc(var(--menu) + 24px)}
+.nicho-topo{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--linha);margin-bottom:24px}
+.nicho-topo h3{font-size:28px;text-transform:capitalize}
+.nicho-topo .qtd{font-size:14px;color:var(--apoio);font-weight:400;letter-spacing:0;margin-left:10px;text-transform:none}
+.nicho-topo .tag{margin-top:8px}
+.setas{display:flex;gap:8px;flex:none}
+.seta{width:44px;height:44px;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;background:#fff;color:var(--titulo)}
+.seta:hover:not(:disabled){border-color:var(--titulo)}
+.seta:disabled{opacity:.35;cursor:default}
+.seta svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.trilho{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 60px)/4);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;user-select:none;-webkit-user-select:none;padding-bottom:4px}
+.trilho::-webkit-scrollbar{display:none}
+.trilho>*{scroll-snap-align:start}
+.trilho.arrastando{scroll-snap-type:none;cursor:grabbing}
+.trilho.arrastando .vframe{cursor:grabbing}
+
+/* Serviços e valores */
+.passos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:44px}
+.passo{border-top:1px solid var(--linha);padding-top:18px}
+.passo .tag{font-size:12px;padding:4px 12px}
+.passo h3{font-size:16px;font-weight:600;letter-spacing:-.02em;margin:12px 0 6px}
+.passo p{font-size:14px;color:var(--apoio)}
+.pacotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:56px;max-width:780px}
+.pacote-topo{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pacote-topo .tag{font-size:12px;padding:4px 12px}
+.pacote{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.pacote h3{font-size:18px;font-weight:600;letter-spacing:-.02em}
+.valor{font-size:32px;font-weight:600;color:var(--titulo);letter-spacing:-.035em;line-height:1.2}
+.valor small{display:block;font-size:13px;font-weight:400;color:var(--apoio);letter-spacing:0}
+.pacote ul{list-style:none;display:grid;gap:10px;flex:1}
+.pacote li{display:flex;gap:10px;align-items:flex-start;font-size:14px}
+.pacote .check{width:20px;height:20px;margin-top:1px}
+.pacote .check svg{width:10px;height:10px}
+.pacote .btn{width:100%}
+.obs{font-size:14px;color:var(--apoio);margin-top:24px;max-width:720px}
+
+/* Contato */
+.contato{text-align:center}
+.contato .sub{margin:0 auto}
+.contato .acoes{justify-content:center;margin-top:30px}
+.duvidas{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:72px;text-align:left}
+.duvida{border-top:1px solid var(--linha);padding-top:18px}
+.duvida h3{font-size:15px;font-weight:600;letter-spacing:-.01em;margin-bottom:6px}
+.duvida p{font-size:14px;color:var(--apoio)}
+
+footer{border-top:1px solid var(--linha);padding:28px 0 104px;font-size:14px;color:var(--apoio)}
+footer .wrap{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
+footer b{color:var(--titulo);font-weight:600}
+
+/* Botão fixo de WhatsApp */
+.zap{position:fixed;right:20px;bottom:20px;width:52px;height:52px;border-radius:50%;background:var(--titulo);color:#fff;display:grid;place-items:center;z-index:40;box-shadow:0 6px 20px rgba(0,0,0,.16)}
+.zap svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* Player grande */
+.player{position:fixed;inset:0;background:rgba(20,20,20,.9);z-index:100;display:none;align-items:center;justify-content:center;padding:24px}
+.player.aberto{display:flex}
+.player video{height:min(86vh,900px);max-width:100%;aspect-ratio:9/16;border-radius:16px;background:#000}
+.fechar{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--titulo);display:grid;place-items:center}
+.fechar svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+
+/* Tablet */
+@media (max-width:1024px){
+  .trilho{grid-auto-columns:calc((100% - 20px)/2)}
+}
+@media (max-width:900px){
+  .links{display:none;position:absolute;top:var(--menu);left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:4px var(--lado) 16px;border-bottom:1px solid var(--linha)}
+  .links.aberto{display:flex}
+  .links a:not(.btn){padding:13px 0;font-size:15px;border-bottom:1px solid var(--linha)}
+  .links .btn{margin-top:14px;min-height:46px}
+  .abrir-menu{display:inline-flex}
+  .capa .wrap,.sobre .wrap{grid-template-columns:1fr;gap:48px}
+  .foto-capa,.sobre .foto{max-width:460px}
+  .duvidas,.passos{grid-template-columns:1fr 1fr}
+  .pacotes{grid-template-columns:1fr;max-width:520px}
+}
+/* Celular */
+@media (max-width:520px){
+  :root{--lado:16px;--menu:60px}
+  section{padding:64px 0}
+  .capa{padding:calc(var(--menu) + 32px) 0 72px}
+  .nichos-linha{font-size:16px}
+  .prova{padding:0 14px}
+  .prova b{font-size:22px}
+  .acoes .btn{flex:1 1 100%}
+  .selo{left:12px;bottom:12px}
+  .trilho{grid-auto-columns:78%;gap:14px}
+  .nicho-topo h3{font-size:24px}
+  .duvidas,.passos{grid-template-columns:1fr;gap:20px}
+  .pacote{padding:22px}
+  .metodo{border-radius:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="menu">
+  <div class="wrap">
+    <a href="#topo" class="logo" id="logo"></a>
+    <button class="abrir-menu" id="abrirMenu" aria-expanded="false" aria-controls="links">Menu</button>
+    <nav class="links" id="links" aria-label="Seções">
+      <a href="#sobre">Sobre mim</a>
+      <a href="#nichos">Nichos</a>
+      <a href="#servicos">Serviços e valores</a>
+      <a href="#contato" class="btn">Falar comigo</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 1. CAPA -->
+  <section class="capa" id="topo">
+    <div class="wrap">
+      <div class="capa-texto">
+        <span class="tag">✦ UGC creator · Brilho da Rafa Chagas</span>
+        <h1 class="nome" id="capaNome"></h1>
+        <p class="nichos-linha" id="capaNichos"></p>
+        <p class="frase" id="capaFrase"></p>
+        <div class="provas" id="capaProvas"></div>
+        <div class="acoes">
+          <a class="btn" href="#nichos">Ver meus vídeos</a>
+          <a class="btn sec" href="#contato">Falar comigo</a>
+        </div>
+      </div>
+      <div class="foto-capa">
+        <div class="foto" id="capaFoto"></div>
+        <div class="selo" role="img" aria-label="Selo Brilho, aluna Rafa Chagas">
+          <svg viewBox="0 0 128 128" aria-hidden="true">
+            <defs><path id="circulo" d="M64,64 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
+            <text font-family="Poppins, sans-serif" font-size="12.5" font-weight="600" fill="#141414">
+              <textPath href="#circulo" textLength="299" lengthAdjust="spacing">BRILHO · ALUNA RAFA CHAGAS ·</textPath>
+            </text>
+          </svg>
+          <span class="estrela" aria-hidden="true">✦</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SOBRE MIM -->
+  <section class="sobre alt" id="sobre">
+    <div class="wrap">
+      <div class="foto" id="sobreFoto"></div>
+      <div class="sobre-texto">
+        <span class="tag">Sobre mim</span>
+        <h2 id="sobreTitulo"></h2>
+        <div id="sobreTexto"></div>
+        <ul class="difs" id="diferenciais"></ul>
+        <span class="metodo">✦ Formada no <b>Método Profissão do Futuro</b> · aluna da Rafa Chagas</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CONTEÚDO POR NICHOS -->
+  <section class="nichos-sec" id="nichos">
+    <div class="wrap">
+      <span class="tag">Nichos</span>
+      <h2>Ache o vídeo do seu nicho</h2>
+      <nav class="atalhos" id="atalhos" aria-label="Nichos"></nav>
+      <div id="listaNichos"></div>
+    </div>
+  </section>
+
+  <!-- 4. SERVIÇOS E VALORES -->
+  <section class="alt" id="servicos">
+    <div class="wrap">
+      <span class="tag">Serviços e valores</span>
+      <h2>Como funciona trabalhar comigo</h2>
+      <p class="sub">Do primeiro contato ao vídeo pronto, cada etapa é combinada com você.</p>
+      <ol class="passos" id="passos"></ol>
+      <div class="pacotes" id="pacotes"></div>
+      <p class="obs" id="servicosObs"></p>
+    </div>
+  </section>
+
+  <!-- 5. CONTATO -->
+  <section class="contato" id="contato">
+    <div class="wrap">
+      <span class="tag">Contato</span>
+      <h2>Bora fazer o vídeo da sua marca?</h2>
+      <p class="sub">Me conta do seu produto e eu te mostro como ele pode aparecer nos meus vídeos, do jeito que a sua cliente gosta de assistir.</p>
+      <div class="acoes">
+        <a class="btn" id="botaoContato" target="_blank" rel="noopener"></a>
+        <a class="btn sec" id="botaoInsta" target="_blank" rel="noopener">Ver meu Instagram</a>
+      </div>
+
+      <div class="duvidas" id="duvidas"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b id="rodapeNome"></b>
+    <span>UGC creator · aluna da Rafa Chagas</span>
+  </div>
+</footer>
+
+<a class="zap" id="zapFixo" target="_blank" rel="noopener"></a>
+
+<div class="player" id="player" role="dialog" aria-modal="true" aria-label="Vídeo" aria-hidden="true">
+  <button class="fechar" id="fecharPlayer" aria-label="Fechar vídeo"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <video id="playerVideo" controls playsinline></video>
+</div>
+
+<script>
+/* =========================================================
+   MONTAGEM DA PÁGINA (não precisa mexer aqui)
+   Os seus dados ficam no objeto DADOS, lá no fim do arquivo.
+   ========================================================= */
+document.addEventListener('DOMContentLoaded', montar);
+
+const $ = (s) => document.querySelector(s);
+const reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const temMouse = matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+const ICONES = {
+  foto: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>',
+  video: '<svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 9.5v5l4-2.5z"/></svg>',
+  play: '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>',
+  esq: '<svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>',
+  dir: '<svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>',
+  check: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  zap: '<svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1.1-4.1A8 8 0 1 1 20 12z"/></svg>',
+  email: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>'
+};
+
+function el(tag, attrs = {}, ...filhos) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === 'class') e.className = v;
+    else if (k === 'text') e.textContent = v;
+    else if (k === 'html') e.innerHTML = v;
+    else e.setAttribute(k, v === true ? '' : v);
+  }
+  for (const f of filhos.flat()) if (f != null && f !== false) e.append(f);
+  return e;
+}
+
+// minúsculas, sem acento, hífen no lugar de espaço
+function slug(t) {
+  return String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+
+function lacuna(tipo, dica, titulo) {
+  const d = el('div', { class: 'lacuna', html: ICONES[tipo] || '' });
+  if (titulo) d.append(el('b', { text: titulo }));
+  if (dica) d.append(el('span', { text: dica }));
+  return d;
+}
+const lacunaTexto = (dica, tag = 'span') => el(tag, { class: 'lacuna-txt', text: dica });
+
+function colocarFoto(alvo, caminho, dica, alt, preguicosa) {
+  alvo.replaceChildren();
+  if (!caminho) { alvo.append(lacuna('foto', dica, 'Falta a foto')); return; }
+  const img = el('img', { src: caminho, alt, loading: preguicosa ? 'lazy' : null });
+  img.addEventListener('error', () => alvo.replaceChildren(lacuna('foto', dica, 'Coloque ' + caminho)));
+  alvo.append(img);
+}
+
+/* ---------- Contato (WhatsApp ou e-mail) ---------- */
+function contatoPrincipal() {
+  const msg = `Oi, ${DADOS.nomeCurto || DADOS.nome}! Vi seu portfólio e quero conversar sobre vídeos pra minha marca.`;
+  const num = String(DADOS.whatsapp || '').replace(/\D/g, '');
+  if (num) {
+    const completo = num.startsWith('55') && num.length >= 12 ? num : '55' + num;
+    return { href: `https://wa.me/${completo}?text=${encodeURIComponent(msg)}`, rotulo: 'Chamar no WhatsApp', icone: 'zap' };
+  }
+  if (DADOS.email) {
+    return { href: `mailto:${DADOS.email}?subject=${encodeURIComponent('Vídeos UGC pra minha marca')}&body=${encodeURIComponent(msg)}`, rotulo: 'Mandar um e-mail', icone: 'email' };
+  }
+  return null;
+}
+function botaoContato(a, c) {
+  if (!c) { a.remove(); return; }
+  a.href = c.href;
+  a.innerHTML = ICONES[c.icone];
+  a.append(c.rotulo);
+}
+
+/* ---------- Métricas (Umami) ---------- */
+function ligarMetricas() {
+  if (!DADOS.umami) return;
+  const s = document.createElement('script');
+  s.src = 'https://cloud.umami.is/script.js';
+  s.defer = true;
+  s.setAttribute('data-website-id', DADOS.umami);
+  document.head.append(s);
+}
+function medirVideo(titulo) {
+  if (!window.umami || typeof window.umami.track !== 'function') return;
+  const nome = ('video-' + (slug(titulo) || 'sem-titulo')).slice(0, 50).replace(/-+$/, '');
+  try { window.umami.track(nome); } catch (e) { /* métrica nunca quebra a página */ }
+}
+
+/* ---------- Player grande ---------- */
+let focoAntes = null;
+function abrirPlayer(v) {
+  const player = $('#player'), pv = $('#playerVideo');
+  focoAntes = document.activeElement;
+  pv.src = v.video;
+  pv.muted = false;
+  player.classList.add('aberto');
+  player.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  pv.play().catch(() => {});
+  $('#fecharPlayer').focus();
+  medirVideo(v.titulo || v.reserva);
+}
+function fecharPlayer() {
+  const player = $('#player'), pv = $('#playerVideo');
+  if (!player.classList.contains('aberto')) return;
+  pv.pause();
+  pv.removeAttribute('src');
+  pv.load();
+  player.classList.remove('aberto');
+  player.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  if (focoAntes) focoAntes.focus();
+}
+
+/* ---------- Card de vídeo ---------- */
+const linkDeRede = (c) => /instagram\.com|tiktok\.com|drive\.google|docs\.google|youtu/i.test(c);
+
+function cardVideo(v, op = {}) {
+  const frame = el('div', { class: 'vframe' });
+  const titulo = v.titulo ? el('h3', { text: v.titulo }) : lacunaTexto('Título curto do vídeo', 'h3');
+  const metaTxt = [v.nicho, v.formato].filter(Boolean).join(' · ');
+  const meta = metaTxt ? el('p', { class: 'vmeta', text: metaTxt })
+    : el('p', { class: 'vmeta' }, lacunaTexto(op.dicaMeta || 'Formato: ADS, review, unboxing...'));
+  const card = el('article', { class: 'vcard' }, frame, titulo, meta);
+
+  let jaFaltou = false;
+  const falta = (dica, aviso) => {
+    if (jaFaltou) return; jaFaltou = true;
+    frame.replaceChildren(lacuna('video', dica, aviso));
+    frame.classList.add('sem');
+    frame.removeAttribute('role'); frame.removeAttribute('tabindex'); frame.removeAttribute('aria-label');
+    if (op.aoFaltar) op.aoFaltar();
+  };
+
+  if (!v.video) { falta(op.dica, 'Falta o vídeo'); return card; }
+  if (linkDeRede(v.video)) {
+    falta('Link de Reels, TikTok ou Drive não toca aqui. Coloque o arquivo .mp4 na pasta midia.', 'Falta o arquivo .mp4');
+    return card;
+  }
+
+  const video = el('video', { src: v.video + '#t=0.1', preload: 'metadata', muted: true, loop: true, playsinline: true, poster: v.capa || null, 'aria-hidden': 'true' });
+  video.muted = true;
+  video.addEventListener('error', () => falta(op.dica, 'Coloque ' + v.video));
+  frame.append(video);
+  if (v.etiqueta) frame.append(el('span', { class: 'tag tag-video', text: v.etiqueta }));
+  frame.append(el('span', { class: 'play', 'aria-hidden': 'true', html: ICONES.play }));
+
+  frame.setAttribute('role', 'button');
+  frame.tabIndex = 0;
+  frame.setAttribute('aria-label', 'Assistir ' + (v.titulo || 'vídeo') + ' com som');
+  frame.addEventListener('click', () => {
+    if (jaFaltou) return;
+    const trilho = frame.closest('.trilho');
+    if (trilho && trilho.dataset.arrastou) return;
+    abrirPlayer(v);
+  });
+  frame.addEventListener('keydown', (e) => {
+    if (!jaFaltou && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); abrirPlayer(v); }
+  });
+  if (temMouse) {
+    frame.addEventListener('mouseenter', () => video.play().catch(() => {}));
+    frame.addEventListener('mouseleave', () => video.pause());
+  }
+  return card;
+}
+
+/* ---------- Carrossel: setas e arrastar ---------- */
+function carrossel(trilho, ant, prox) {
+  const comportamento = reduzido ? 'auto' : 'smooth';
+  const atualizar = () => {
+    ant.disabled = trilho.scrollLeft <= 2;
+    prox.disabled = trilho.scrollLeft + trilho.clientWidth >= trilho.scrollWidth - 2;
+  };
+  ant.addEventListener('click', () => trilho.scrollBy({ left: -trilho.clientWidth, behavior: comportamento }));
+  prox.addEventListener('click', () => trilho.scrollBy({ left: trilho.clientWidth, behavior: comportamento }));
+  trilho.addEventListener('scroll', atualizar, { passive: true });
+  addEventListener('resize', atualizar);
+  setTimeout(atualizar, 50);
+
+  // arrastar com o mouse (no celular o dedo já desliza sozinho)
+  let ativo = false, moveu = false, x0 = 0, s0 = 0;
+  trilho.addEventListener('pointerdown', (e) => {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    ativo = true; moveu = false; x0 = e.clientX; s0 = trilho.scrollLeft;
+  });
+  addEventListener('pointermove', (e) => {
+    if (!ativo) return;
+    const dx = e.clientX - x0;
+    if (!moveu && Math.abs(dx) > 6) { moveu = true; trilho.classList.add('arrastando'); }
+    if (moveu) trilho.scrollLeft = s0 - dx;
+  });
+  addEventListener('pointerup', () => {
+    if (!ativo) return;
+    ativo = false;
+    if (moveu) {
+      trilho.dataset.arrastou = '1';
+      setTimeout(() => delete trilho.dataset.arrastou, 80);
+      trilho.classList.remove('arrastando');
+    }
+  });
+  trilho.addEventListener('dragstart', (e) => e.preventDefault());
+}
+
+/* ---------- Seções ---------- */
+function montarCapa() {
+  $('#logo').append(DADOS.nome, el('i', { text: '.' }));
+  $('#capaNome').textContent = DADOS.nome;
+  $('#capaNichos').textContent = 'UGC creator de ' + DADOS.nichosResumo;
+  $('#capaFrase').textContent = DADOS.frase;
+  DADOS.provas.forEach((p) => {
+    $('#capaProvas').append(el('div', { class: 'prova' },
+      p.valor ? el('b', { text: p.valor }) : lacunaTexto('preencha', 'b'),
+      el('span', { text: p.rotulo })));
+  });
+  colocarFoto($('#capaFoto'), DADOS.fotoCapa,
+    'Retrato com rosto, luz natural e ambiente real. Sem selfie: a capa mostra o seu nível.', 'Foto de ' + DADOS.nome, false);
+
+  const menu = $('#links'), botao = $('#abrirMenu');
+  botao.addEventListener('click', () => {
+    const aberto = menu.classList.toggle('aberto');
+    botao.setAttribute('aria-expanded', aberto);
+  });
+  menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => {
+    menu.classList.remove('aberto'); botao.setAttribute('aria-expanded', 'false');
+  }));
+}
+
+function montarSobre() {
+  $('#sobreTitulo').textContent = `Prazer, eu sou a ${DADOS.nomeCurto || DADOS.nome}.`;
+  DADOS.sobreTexto.forEach((par) => $('#sobreTexto').append(
+    par ? el('p', { text: par }) : el('p', {}, lacunaTexto('Conte sua rotina e por que as marcas do seu nicho combinam com você (2 ou 3 linhas).'))));
+  DADOS.diferenciais.forEach((d) => $('#diferenciais').append(
+    el('li', {}, el('span', { class: 'check', html: ICONES.check }), el('span', { text: d }))));
+  colocarFoto($('#sobreFoto'), DADOS.fotoSobre,
+    'Foto sua no dia a dia, de preferência gravando ou usando um produto. Luz natural.', DADOS.nome + ' no dia a dia', true);
+}
+
+function montarNichos() {
+  const atalhos = $('#atalhos'), lista = $('#listaNichos');
+  DADOS.nichos.forEach((n) => {
+    const id = 'nicho-' + slug(n.nome);
+    atalhos.append(el('a', { class: 'atalho', href: '#' + id, text: n.nome }));
+
+    const qtd = el('span', { class: 'qtd' });
+    const minimo = el('span', { class: 'tag', text: 'mínimo 3 vídeos: com menos, tire o nicho', hidden: true });
+    const ant = el('button', { class: 'seta', 'aria-label': 'Vídeos anteriores de ' + n.nome, html: ICONES.esq });
+    const prox = el('button', { class: 'seta', 'aria-label': 'Próximos vídeos de ' + n.nome, html: ICONES.dir });
+    const trilho = el('div', { class: 'trilho', 'aria-label': 'Vídeos de ' + n.nome });
+
+    const videos = n.videos || [];
+    let faltando = 0;
+    const atualizar = () => {
+      const ok = videos.length - faltando;
+      qtd.textContent = ok === 1 ? '1 vídeo' : ok + ' vídeos';
+      minimo.hidden = ok >= 3;
+    };
+    const pasta = 'midia/nichos/' + n.nome + '/';
+    videos.forEach((v, i) => trilho.append(cardVideo({ ...v, reserva: n.nome + '-' + (i + 1) }, {
+      dica: 'Vídeo vertical de ' + n.nome + ' em .mp4, até 15 MB, na pasta ' + pasta,
+      aoFaltar: () => { faltando++; atualizar(); }
+    })));
+    // espaços vazios até completar 3
+    for (let i = videos.length; i < 3; i++) {
+      trilho.append(cardVideo({}, { dica: 'Coloque mais um vídeo de ' + n.nome + ' em ' + pasta }));
+    }
+    atualizar();
+
+    lista.append(el('div', { class: 'nicho', id },
+      el('div', { class: 'nicho-topo' },
+        el('div', {}, el('h3', {}, n.nome, qtd), minimo),
+        el('div', { class: 'setas' }, ant, prox)),
+      trilho));
+    carrossel(trilho, ant, prox);
+  });
+
+  // link com ?c=nicho abre já na página do nicho
+  const c = new URLSearchParams(location.search).get('c');
+  if (c) {
+    const alvo = document.getElementById('nicho-' + slug(c));
+    if (alvo) setTimeout(() => alvo.scrollIntoView({ behavior: reduzido ? 'auto' : 'smooth', block: 'start' }), 300);
+  }
+}
+
+function montarServicos() {
+  const s = DADOS.servicos;
+  s.passos.forEach((p, i) => $('#passos').append(el('li', { class: 'passo' },
+    el('span', { class: 'tag', text: 'Passo ' + (i + 1) }),
+    p.titulo ? el('h3', { text: p.titulo }) : el('h3', {}, lacunaTexto('Nome da etapa')),
+    p.texto ? el('p', { text: p.texto }) : el('p', {}, lacunaTexto('Explique a etapa em uma linha')))));
+
+  s.pacotes.forEach((p) => {
+    const itens = (p.inclui || []).filter(Boolean);
+    $('#pacotes').append(el('article', { class: 'pacote' },
+      el('div', { class: 'pacote-topo' },
+        p.nome ? el('h3', { text: p.nome }) : el('h3', {}, lacunaTexto('Nome do pacote (ex.: 1 vídeo)')),
+        p.selo ? el('span', { class: 'tag', text: p.selo }) : null),
+      el('div', { class: 'valor' },
+        p.valor ? p.valor : lacunaTexto('R$ valor'),
+        el('small', { text: p.detalheValor || 'por pacote' })),
+      el('ul', {}, itens.length
+        ? itens.map((t) => el('li', {}, el('span', { class: 'check', html: ICONES.check }), el('span', { text: t })))
+        : el('li', {}, lacunaTexto('O que está incluído (vídeos, roteiro, revisões...)'))),
+      el('a', { class: 'btn sec', href: '#contato', text: 'Quero esse' })));
+  });
+
+  const obs = $('#servicosObs');
+  if (s.observacao) obs.textContent = s.observacao;
+  else obs.append(lacunaTexto('Observação opcional (ex.: como cobra uso em anúncio ou exclusividade)'));
+}
+
+function montarContato() {
+  const c = contatoPrincipal();
+  botaoContato($('#botaoContato'), c);
+  botaoContato($('#zapFixo'), c && { ...c, rotulo: '' });
+  if (c) $('#zapFixo').setAttribute('aria-label', c.rotulo);
+
+  const insta = String(DADOS.instagram || '').replace(/^@/, '').trim();
+  if (insta) $('#botaoInsta').href = 'https://www.instagram.com/' + insta + '/';
+  else $('#botaoInsta').remove();
+
+  DADOS.duvidas.forEach((d) => $('#duvidas').append(el('div', { class: 'duvida' },
+    el('h3', { text: d.pergunta }),
+    d.resposta ? el('p', { text: d.resposta }) : el('p', {}, lacunaTexto('Escreva sua resposta aqui')))));
+  $('#rodapeNome').textContent = DADOS.nome;
+}
+
+function montar() {
+  ligarMetricas();
+  montarCapa();
+  montarSobre();
+  montarNichos();
+  montarServicos();
+  montarContato();
+
+  $('#fecharPlayer').addEventListener('click', fecharPlayer);
+  $('#player').addEventListener('click', (e) => { if (e.target.id === 'player') fecharPlayer(); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') fecharPlayer(); });
+}
+
+/* =========================================================
+   DADOS: É SÓ MEXER AQUI PRA TROCAR TUDO NA PÁGINA
+   Campo vazio ("") vira um espaço listrado com dica.
+   ========================================================= */
+const DADOS = {
+  // Seu nome completo (aparece no menu, na capa e no rodapé)
+  nome: "Ana Clara Paudarco",
+  // Como você quer ser chamada ("Prazer, eu sou a ..." e mensagem do WhatsApp)
+  nomeCurto: "Ana Clara",
+  // Seu @ do Instagram
+  instagram: "@clara_paudarco_",
+  // WhatsApp com DDD, só números. Se ficar vazio, o botão vira e-mail.
+  whatsapp: "77999443465",
+  // E-mail de parcerias
+  email: "anapaudarcoparcerias@gmail.com",
+  // Endereço do site publicado (se mudar, troque também nas tags og lá no topo do arquivo)
+  site: "https://anapaudarco.github.io/portfolio/",
+  // ID do site no Umami (ex.: "1a2b3c4d-..."). Vazio = sem métricas.
+  umami: "",
+  // Seus nichos numa linha só (vira "UGC creator de ...")
+  nichosResumo: "beleza, skincare e maquiagem",
+  // A frase do que você faz pela marca
+  frase: "Crio conteúdos autênticos e estratégicos que conectam marcas e pessoas, apresentando produtos de forma natural, como uma indicação de amiga, despertando confiança e vontade de comprar.",
+  // Os números da capa: valor em destaque e o texto embaixo.
+  provas: [
+    { valor: "2", rotulo: "nichos que domino" },
+    { valor: "7 a 10 dias", rotulo: "prazo de entrega" }
+  ],
+  // Fotos (coloque os arquivos na pasta midia com estes nomes)
+  fotoCapa: "midia/capa.jpg",
+  fotoSobre: "midia/sobre.jpg",
+  // Texto do Sobre mim: um item por parágrafo. Item vazio = espaço listrado com dica.
+  sobreTexto: [
+    "Sou a Ana Clara, UGC creator em Guanambi, na Bahia. Crio vídeos de beleza, skincare e maquiagem que apresentam o produto do jeito que a gente indica pra uma amiga.",
+    "Beleza faz parte da minha rotina desde sempre. Da skincare da noite à maquiagem do dia, eu vivo o que mostro nos vídeos, e é essa verdade que faz a cliente confiar e querer comprar."
+  ],
+  // Seus 3 diferenciais
+  diferenciais: [
+    "Estudo a dor do cliente da marca antes de criar.",
+    "Roteiro meu, aprovado pela marca antes de gravar.",
+    "Edição pronta pra anúncio, com gancho forte e som tratado."
+  ],
+  // Um bloco por nicho, cada um com pelo menos 3 vídeos.
+  // Pra mais vídeos, copie uma linha e troque o número do arquivo.
+  // etiqueta (opcional): selo em cima do vídeo, ex.: "✦ Estético". Sem etiqueta, não aparece nada.
+  nichos: [
+    { nome: "beleza", videos: [
+      { titulo: "Océane Glow Blush Stick", formato: "Nativo", video: "midia/nichos/beleza/1.mp4" },
+      { titulo: "Océane · Grade", formato: "Estético", etiqueta: "✦ Estético", video: "midia/nichos/beleza/2.mp4" },
+      { titulo: "Océane · Segredo", formato: "Estético", etiqueta: "✦ Estético", video: "midia/nichos/beleza/3.mp4" },
+      { titulo: "Océane · Marca", formato: "Estético", etiqueta: "✦ Estético", video: "midia/nichos/beleza/4.mp4" },
+      { titulo: "Océane · Tela dividida", formato: "Estético", etiqueta: "✦ Estético", video: "midia/nichos/beleza/5.mp4" },
+      { titulo: "Océane · Celular", formato: "Estético", etiqueta: "✦ Estético", video: "midia/nichos/beleza/6.mp4" }
+    ] },
+    { nome: "skincare", videos: [
+      { titulo: "Garnier Toque Seco", formato: "Review", video: "midia/nichos/skincare/1.mp4" },
+      { titulo: "Medicube Jelly", formato: "Review", video: "midia/nichos/skincare/2.mp4" },
+      { titulo: "Simple Organic", formato: "Nativo", video: "midia/nichos/skincare/3.mp4" }
+    ] }
+  ],
+  // Serviços e valores
+  servicos: {
+    // Como funciona: uma etapa por linha (titulo e texto curto)
+    passos: [
+      { titulo: "Briefing", texto: "Você me conta do produto, do público e do objetivo do vídeo." },
+      { titulo: "Roteiro", texto: "Escrevo o roteiro pensando na dor da sua cliente e você aprova antes de eu gravar." },
+      { titulo: "Gravação e edição", texto: "Gravo e edito pronto pra anúncio, com gancho forte e som tratado." },
+      { titulo: "Entrega", texto: "Você recebe o vídeo no prazo combinado, pronto pra postar ou anunciar." }
+    ],
+    // Pacotes: nome, valor (ex.: "R$ 300"), detalheValor (texto pequeno embaixo do valor),
+    // selo (opcional, etiqueta lavanda no canto) e o que inclui
+    pacotes: [
+      { nome: "1 vídeo", valor: "R$ 200", detalheValor: "por vídeo", selo: "", inclui: [
+        "Roteiro meu, aprovado por você antes de gravar",
+        "Edição pronta pra anúncio, com gancho forte e som tratado",
+        "Até 2 revisões",
+        "Entrega em 7 a 10 dias"
+      ] },
+      { nome: "3 vídeos", valor: "R$ 500", detalheValor: "você economiza R$ 100", selo: "Mais vantajoso", inclui: [
+        "3 roteiros meus, aprovados por você antes de gravar",
+        "Edição pronta pra anúncio, com gancho forte e som tratado",
+        "Até 2 revisões",
+        "Entrega em 7 a 10 dias"
+      ] }
+    ],
+    // Uma linha opcional embaixo dos pacotes
+    observacao: "Quer usar o vídeo em anúncio pago? É só somar R$ 150 por 30 dias de anúncio."
+  },
+  // As dúvidas do contato (pergunta e resposta).
+  duvidas: [
+    { pergunta: "Onde posso usar o conteúdo?", resposta: "Nas redes sociais da sua marca. Pra usar em anúncio pago, é só somar R$ 150 por 30 dias." },
+    { pergunta: "Por quanto tempo?", resposta: "Nas redes da sua marca, o vídeo pode ficar postado sem prazo. Em anúncio pago, o uso vale por 30 dias e pode ser renovado." },
+    { pergunta: "Qual o prazo?", resposta: "A entrega leva de 7 a 10 dias." }
+  ]
+};
+</script>
+</body>
+</html>
