@@ -538,7 +538,7 @@ function montarNichos() {
     const atualizar = () => {
       const ok = videos.length - faltando;
       qtd.textContent = ok === 1 ? '1 vídeo' : ok + ' vídeos';
-      minimo.hidden = ok >= 3;
+      minimo.hidden = ok >= (n.minimo ?? 3);
     };
     const pasta = 'midia/nichos/' + n.nome + '/';
     videos.forEach((v, i) => trilho.append(cardVideo({ ...v, reserva: n.nome + '-' + (i + 1) }, {
@@ -546,7 +546,7 @@ function montarNichos() {
       aoFaltar: () => { faltando++; atualizar(); }
     })));
     // espaços vazios até completar 3
-    for (let i = videos.length; i < 3; i++) {
+    for (let i = videos.length; i < (n.minimo ?? 3); i++) {
       trilho.append(cardVideo({}, { dica: 'Coloque mais um vídeo de ' + n.nome + ' em ' + pasta }));
     }
     atualizar();
@@ -615,7 +615,7 @@ const DADOS = {
   // ID do site no Umami (ex.: "1a2b3c4d-..."). Vazio = sem métricas.
   umami: "",
   // Seus nichos numa linha só (vira "UGC creator de ...")
-  nichosResumo: "beleza, skincare e maquiagem",
+  nichosResumo: "beleza, skincare, maquiagem e acessórios",
   // A frase do que você faz pela marca
   frase: "Crio conteúdos autênticos e estratégicos que conectam marcas e pessoas, apresentando produtos de forma natural, como uma indicação de amiga, despertando confiança e vontade de comprar.",
   // Fotos (coloque os arquivos na pasta midia com estes nomes)
@@ -635,6 +635,7 @@ const DADOS = {
   // Um bloco por nicho, cada um com pelo menos 3 vídeos.
   // Pra mais vídeos, copie uma linha e troque o número do arquivo.
   // etiqueta (opcional): selo em cima do vídeo, ex.: "✦ Estético". Sem etiqueta, não aparece nada.
+  // minimo (opcional): quantos vídeos o nicho pede antes de mostrar espaços vazios (padrão 3).
   nichos: [
     { nome: "beleza", videos: [
       { titulo: "Contém 1g Booster Iluminador", formato: "Tutorial", video: "midia/nichos/beleza/7.mp4" },
@@ -650,6 +651,9 @@ const DADOS = {
       { titulo: "Medicube Jelly", formato: "Review", video: "midia/nichos/skincare/2.mp4" },
       { titulo: "Simple Organic", formato: "Nativo", video: "midia/nichos/skincare/3.mp4" },
       { titulo: "Garnier Vitamina C", formato: "Review", video: "midia/nichos/skincare/4.mp4" }
+    ] },
+    { nome: "acessórios", minimo: 1, videos: [
+      { titulo: "Joias douradas", formato: "Nativo", video: "midia/nichos/acessorios/1.mp4" }
     ] }
   ],
   // As dúvidas do contato (pergunta e resposta).
