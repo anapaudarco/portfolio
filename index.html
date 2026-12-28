@@ -15,7 +15,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root{
@@ -183,6 +183,113 @@ footer b{color:var(--papel);font-weight:600}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* =========================================================
+   VISUAL: mesma estética do portfólio do Canva
+   Títulos em Poppins minúscula + destaque em Cormorant itálica,
+   tons neutros variados, estrelinhas e molduras brancas.
+   ========================================================= */
+:root{
+  --creme:#F7F0E8; --rosado:#E8CFC6; --salvia:#CDD2BE; --areia:#E6D3B8; --malva:#D6C8CE; --caramelo:#DAB491; --cafe:#33231D;
+  --branco:var(--creme); --papel:#FFFFFF; --cinza:var(--areia); --linha:rgba(51,35,29,.2); --titulo:var(--cafe); --texto:var(--cafe); --apoio:#5C463B;
+  --acento:#96492A; --acento-claro:#FFFFFF; --oliva:#96492A;
+  --serifa:"Cormorant Garamond",Georgia,serif;
+  --estrela:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 3 63 36 98 38 71 60 80 95 50 76 20 95 29 60 2 38 37 36Z'/%3E%3C/svg%3E");
+}
+h2{font-size:clamp(34px,4.8vw,60px);font-weight:700;letter-spacing:-.05em;line-height:1.02;text-transform:lowercase}
+h1 em,h2 em,.chamada{font-family:var(--serifa);font-style:italic;font-weight:600;letter-spacing:-.01em;font-size:1.22em;line-height:.9;color:var(--acento);text-transform:none}
+.tag{background:var(--cafe);color:#fff}
+.btn.sec{background:#fff;border-color:#fff}
+.menu{background:var(--creme);border-bottom:0}
+.logo{font-family:var(--serifa);font-size:25px;font-weight:600;letter-spacing:-.01em}
+
+/* Estrelinhas */
+.star{position:absolute;width:var(--t,40px);height:var(--t,40px);background:var(--c,#fff);-webkit-mask:var(--estrela) center/contain no-repeat;mask:var(--estrela) center/contain no-repeat;transform:rotate(var(--g,12deg));pointer-events:none}
+section>.wrap{position:relative}
+
+/* Capa */
+.capa{background:var(--rosado)}
+.nome{font-family:var(--serifa);font-size:clamp(68px,9.4vw,132px);font-weight:600;letter-spacing:-.03em;line-height:.8;margin:28px 0 34px}
+.nome em{display:block;font-size:.8em;line-height:.95;margin-left:.32em}
+.nichos-linha{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.nichos-linha span,.atalho{background:#fff;color:var(--cafe);border:0;border-radius:999px;padding:8px 20px;font-size:15px;font-weight:500;text-transform:lowercase;line-height:1.5}
+.nichos-linha span:nth-child(5n+1){background:var(--cafe);color:#fff}
+.nichos-linha span:nth-child(5n+2){background:var(--salvia)}
+.nichos-linha span:nth-child(5n+3){background:var(--areia)}
+.nichos-linha span:nth-child(5n+4){background:#fff}
+.nichos-linha span:nth-child(5n){background:var(--caramelo)}
+.frase{margin-top:22px}
+.foto{border:8px solid #fff;border-radius:28px}
+.foto-capa .foto,.sobre .foto{box-shadow:none}
+
+/* Sobre mim */
+.sobre.alt{background:var(--creme)}
+.metodo{background:var(--salvia);border:0}
+
+/* Nichos: cada um com a sua cor */
+.nichos-sec{padding-bottom:0;background:var(--areia);isolation:isolate}
+.nichos-sec h2{margin-bottom:20px}
+.atalho:nth-child(1){background:var(--caramelo)}
+.atalho:nth-child(2){background:var(--malva)}
+.atalho:nth-child(3){background:var(--rosado)}
+.atalho:nth-child(4){background:var(--salvia)}
+.atalho:hover{background:var(--cafe);color:#fff}
+.nicho{position:relative;margin-top:0;padding:72px 0 64px;scroll-margin-top:var(--menu);--fundo:var(--rosado)}
+.nicho::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:var(--fundo);z-index:-1}
+#listaNichos{margin-top:72px}
+#nicho-beleza{--fundo:var(--caramelo);--acento:#6B2C14;--apoio:#4A3328}
+#nicho-cabelo{--fundo:var(--malva);--acento:#7A3519}
+#nicho-skincare{--fundo:var(--rosado)}
+#nicho-acessorios{--fundo:var(--salvia);--acento:#7A3519}
+.nicho-topo>div:first-child{min-width:0}
+.nicho-topo{border-bottom:0;padding-bottom:0;margin-bottom:28px}
+.nicho-topo h3{font-size:clamp(34px,4.4vw,54px);font-weight:700;letter-spacing:-.05em;line-height:1;text-transform:lowercase}
+.nicho-topo .chamada{display:inline-block;margin-left:.16em}
+.nicho-topo .qtd{display:block;margin:12px 0 0;font-size:15px;line-height:1.5}
+.seta{background:#fff;border-color:#fff}
+.trilho{padding-bottom:36px}
+.vframe{border:6px solid #fff;border-radius:22px}
+.vcard:nth-child(even){transform:translateY(28px)}
+.vmeta{color:var(--apoio)}
+.play{background:#fff}
+
+/* Pacotes */
+#pacotes{background:var(--cafe)}
+#pacotes h2{color:#fff}
+#pacotes h2 em{color:#E2B08C}
+#pacotes .tag{background:var(--rosado);color:var(--cafe)}
+.pacote{border:0;border-radius:24px;background:var(--rosado)}
+.pacote:nth-child(2){background:var(--salvia)}
+.pacote:nth-child(3){background:var(--areia)}
+.pacote h3{font-family:var(--serifa);font-style:italic;font-weight:600;font-size:34px;letter-spacing:-.01em;line-height:1;color:#7A3519}
+.pacote p{color:var(--cafe)}
+.pacote .valor{font-size:42px;font-weight:700;letter-spacing:-.05em;color:var(--cafe)}
+.pacotes-nota{color:var(--creme)}
+
+/* Contato */
+.contato.alt{background:var(--rosado)}
+.contato h2{max-width:14em;margin-inline:auto}
+footer{color:var(--areia)}
+
+h2 em{white-space:nowrap;margin-left:.06em}
+.chamada{white-space:nowrap}
+@media (max-width:900px){
+  .star{--t:32px!important}
+  .star.so-grande{display:none}
+  .capa .star{top:8px!important;left:auto!important;right:var(--lado)}
+  .sobre .star{top:-14px!important;right:22px!important}
+  .nichos-sec .star,#pacotes .star{top:-14px!important;right:var(--lado)!important}
+  .contato .star{top:-22px!important}
+}
+@media (max-width:520px){
+  .foto{border-width:6px}
+  .nome{margin:24px 0 26px}
+  .vcard:nth-child(even){transform:none}
+  .trilho{padding-bottom:4px}
+  .nicho{padding:52px 0 48px}
+  #listaNichos{margin-top:48px}
+  .nicho-topo .chamada{display:block;margin:2px 0 0 .3em}
+}
 </style>
 </head>
 <body>
@@ -203,10 +310,11 @@ footer b{color:var(--papel);font-weight:600}
   <!-- 1. CAPA -->
   <section class="capa" id="topo">
     <div class="wrap">
+      <span class="star" aria-hidden="true" style="top:-26px;left:46%;--t:52px;--c:#fff;--g:12deg"></span><span class="star so-grande" aria-hidden="true" style="top:44px;left:42%;--t:26px;--c:#96492A;--g:-14deg"></span>
       <div class="capa-texto">
         <span class="tag">✦ UGC creator · Brilho da Rafa Chagas</span>
         <h1 class="nome" id="capaNome"></h1>
-        <p class="nichos-linha" id="capaNichos"></p>
+        <div class="nichos-linha" id="capaNichos"></div>
         <p class="frase" id="capaFrase"></p>
         <div class="acoes">
           <a class="btn" href="#nichos">Ver meus vídeos</a>
@@ -231,6 +339,7 @@ footer b{color:var(--papel);font-weight:600}
   <!-- 2. SOBRE MIM -->
   <section class="sobre alt" id="sobre">
     <div class="wrap">
+      <span class="star" aria-hidden="true" style="top:-34px;right:20px;--t:46px;--c:#C4916A;--g:12deg"></span><span class="star so-grande" aria-hidden="true" style="top:18px;right:84px;--t:26px;--c:#B9C2A3;--g:-12deg"></span>
       <div class="foto" id="sobreFoto"></div>
       <div class="sobre-texto">
         <span class="tag">Sobre mim</span>
@@ -245,6 +354,7 @@ footer b{color:var(--papel);font-weight:600}
   <!-- 3. CONTEÚDO POR NICHOS -->
   <section class="nichos-sec" id="nichos">
     <div class="wrap">
+      <span class="star" aria-hidden="true" style="top:4px;right:40px;--t:50px;--c:#96492A;--g:12deg"></span><span class="star so-grande" aria-hidden="true" style="top:66px;right:104px;--t:28px;--c:#fff;--g:-12deg"></span>
       <span class="tag">Nichos</span>
       <h2>Ache o vídeo do seu <em>nicho</em></h2>
       <nav class="atalhos" id="atalhos" aria-label="Nichos"></nav>
@@ -252,9 +362,10 @@ footer b{color:var(--papel);font-weight:600}
     </div>
   </section>
 
-  <!-- 4. PACOTES --><section id="pacotes"><div class="wrap"><span class="tag">Pacotes</span><h2>Valores de referência</h2><div class="pacotes"><div class="pacote"><h3>Teste</h3><p class="valor">R$ 350</p><p>1 vídeo de 30s orgânico + 3 fotos.</p></div><div class="pacote"><h3>Conteúdo</h3><p class="valor">R$ 800</p><p>3 vídeos de 30s orgânicos + 5 fotos.</p></div><div class="pacote"><h3>Ads</h3><p class="valor">R$ 1.050</p><p>3 vídeos de 30s para anúncios + 5 fotos.</p></div></div><p class="pacotes-nota">Avulso: orgânico a partir de R$ 250 · ads a partir de R$ 350.</p></div></section><!-- 5. CONTATO -->
+  <!-- 4. PACOTES --><section id="pacotes"><div class="wrap"><span class="star" aria-hidden="true" style="top:0;right:40px;--t:50px;--c:#E2B08C;--g:12deg"></span><span class="star so-grande" aria-hidden="true" style="top:62px;right:104px;--t:28px;--c:#CDD2BE;--g:-12deg"></span><span class="tag">Pacotes</span><h2>Valores de <em>referência</em></h2><div class="pacotes"><div class="pacote"><h3>Teste</h3><p class="valor">R$ 350</p><p>1 vídeo de 30s orgânico + 3 fotos.</p></div><div class="pacote"><h3>Conteúdo</h3><p class="valor">R$ 800</p><p>3 vídeos de 30s orgânicos + 5 fotos.</p></div><div class="pacote"><h3>Ads</h3><p class="valor">R$ 1.050</p><p>3 vídeos de 30s para anúncios + 5 fotos.</p></div></div><p class="pacotes-nota">Avulso: orgânico a partir de R$ 250 · ads a partir de R$ 350.</p></div></section><!-- 5. CONTATO -->
   <section class="contato alt" id="contato">
     <div class="wrap">
+      <span class="star" aria-hidden="true" style="top:0;left:9%;--t:50px;--c:#fff;--g:-10deg"></span><span class="star so-grande" aria-hidden="true" style="top:120px;right:10%;--t:36px;--c:#C4916A;--g:14deg"></span>
       <span class="tag">Contato</span>
       <h2>Bora fazer o vídeo da sua <em>marca</em>?</h2>
       <p class="sub">Me conta do seu produto e eu te mostro como ele pode aparecer nos meus vídeos, do jeito que a sua cliente gosta de assistir.</p>
@@ -496,7 +607,8 @@ function montarCapa() {
   const partes = DADOS.nome.trim().split(' ');
   const ultimo = partes.length > 1 ? partes.pop() : '';
   $('#capaNome').append(partes.join(' ') + (ultimo ? ' ' : ''), ultimo ? el('em', { text: ultimo }) : '');
-  $('#capaNichos').textContent = 'UGC creator de ' + DADOS.nichosResumo;
+  // cada nicho vira uma etiqueta colorida
+  DADOS.nichosResumo.split(/,\s*|\s+e\s+/).filter(Boolean).forEach((n) => $('#capaNichos').append(el('span', { text: n })));
   $('#capaFrase').textContent = DADOS.frase;
   colocarFoto($('#capaFoto'), DADOS.fotoCapa,
     'Retrato com rosto, luz natural e ambiente real. Sem selfie: a capa mostra o seu nível.', 'Foto de ' + DADOS.nome, false);
@@ -553,7 +665,7 @@ function montarNichos() {
 
     lista.append(el('div', { class: 'nicho', id },
       el('div', { class: 'nicho-topo' },
-        el('div', {}, el('h3', {}, n.nome, qtd), minimo),
+        el('div', {}, el('h3', {}, n.nome, n.chamada ? ' ' : '', n.chamada ? el('em', { class: 'chamada', text: n.chamada }) : ''), qtd, minimo),
         el('div', { class: 'setas' }, ant, prox)),
       trilho));
     carrossel(trilho, ant, prox);
@@ -614,7 +726,7 @@ const DADOS = {
   site: "https://anapaudarco.github.io/portfolio/",
   // ID do site no Umami (ex.: "1a2b3c4d-..."). Vazio = sem métricas.
   umami: "",
-  // Seus nichos numa linha só (vira "UGC creator de ...")
+  // Seus nichos numa linha só (cada um vira uma etiqueta na capa)
   nichosResumo: "beleza, cabelo, skincare, maquiagem e acessórios",
   // A frase do que você faz pela marca
   frase: "Crio conteúdos autênticos e estratégicos que conectam marcas e pessoas, apresentando produtos de forma natural, como uma indicação de amiga, despertando confiança e vontade de comprar.",
@@ -635,9 +747,10 @@ const DADOS = {
   // Um bloco por nicho, cada um com pelo menos 3 vídeos.
   // Pra mais vídeos, copie uma linha e troque o número do arquivo.
   // etiqueta (opcional): selo em cima do vídeo, ex.: "✦ Estético". Sem etiqueta, não aparece nada.
+  // chamada (opcional): a palavra em itálico ao lado do nome do nicho.
   // minimo (opcional): quantos vídeos o nicho pede antes de mostrar espaços vazios (padrão 3).
   nichos: [
-    { nome: "beleza", videos: [
+    { nome: "beleza", chamada: "sem complicar", videos: [
       { titulo: "Contém 1g Booster Iluminador", formato: "Tutorial", video: "midia/nichos/beleza/7.mp4" },
       { titulo: "Océane Glow Blush Stick", formato: "Nativo", video: "midia/nichos/beleza/1.mp4" },
       { titulo: "Océane · Grade", formato: "Estético", etiqueta: "✦ Estético", video: "midia/nichos/beleza/2.mp4" },
@@ -646,16 +759,16 @@ const DADOS = {
       { titulo: "Océane · Tela dividida", formato: "Estético", etiqueta: "✦ Estético", video: "midia/nichos/beleza/5.mp4" },
       { titulo: "Océane · Celular", formato: "Estético", etiqueta: "✦ Estético", video: "midia/nichos/beleza/6.mp4" }
     ] },
-    { nome: "cabelo", minimo: 1, videos: [
+    { nome: "cabelo", chamada: "com história", minimo: 1, videos: [
       { titulo: "Sebastian Dark Oil", formato: "Nativo", video: "midia/nichos/cabelo/1.mp4" }
     ] },
-    { nome: "skincare", videos: [
+    { nome: "skincare", chamada: "na vida real", videos: [
       { titulo: "Garnier Toque Seco", formato: "Review", video: "midia/nichos/skincare/1.mp4" },
       { titulo: "Medicube Jelly", formato: "Review", video: "midia/nichos/skincare/2.mp4" },
       { titulo: "Simple Organic", formato: "Nativo", video: "midia/nichos/skincare/3.mp4" },
       { titulo: "Garnier Vitamina C", formato: "Review", video: "midia/nichos/skincare/4.mp4" }
     ] },
-    { nome: "acessórios", minimo: 1, videos: [
+    { nome: "acessórios", chamada: "no detalhe", minimo: 1, videos: [
       { titulo: "Joias prateadas", formato: "Nativo", video: "midia/nichos/acessorios/2.mp4" },
       { titulo: "Joias douradas", formato: "Nativo", video: "midia/nichos/acessorios/1.mp4" }
     ] }
